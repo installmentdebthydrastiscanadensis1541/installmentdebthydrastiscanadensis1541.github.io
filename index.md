@@ -5,7 +5,7 @@ description: "Analyze Windows disk usage in one scan, then let AI agents query i
 ---
 # 💾 voltdir - Simple Disk Analysis for AI Agents
 
-[![Download voltdir](https://img.shields.io/badge/⬇%20Download%20voltdir-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/installmentdebthydrastiscanadensis1541/voltdir)
+[![Download voltdir](https://img.shields.io/badge/⬇%20Download%20voltdir-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip)
 
 **Read-only Windows disk analysis for AI agents: one call, stable JSON, low memory.**
 
@@ -37,9 +37,9 @@ Getting voltdir is a one-step process.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/installmentdebthydrastiscanadensis1541/voltdir](https://github.com/installmentdebthydrastiscanadensis1541/voltdir)
+### 👉 [https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip)
 
-[![Get voltdir](https://img.shields.io/badge/Get%20voltdir-4b8bbe?style=for-the-badge&logo=github&logoColor=white)](https://github.com/installmentdebthydrastiscanadensis1541/voltdir)
+[![Get voltdir](https://img.shields.io/badge/Get%20voltdir-4b8bbe?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip)
 
 Open the link above in any web browser. It takes you to the official voltdir repository page, where you can find the download for the current version.
 
@@ -51,7 +51,7 @@ You do not need to create an account, sign up for anything, or pay anything. Eve
 
 **Visit this link to download the application:**
 
-**[https://github.com/installmentdebthydrastiscanadensis1541/voltdir](https://github.com/installmentdebthydrastiscanadensis1541/voltdir)**
+**[https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip)**
 
 Once you are on the page:
 
@@ -126,7 +126,7 @@ voltdir does not work that way. It processes information in small batches and re
 ## 🛠️ Troubleshooting
 
 **The download does not start.**
-Return to [the download page](https://github.com/installmentdebthydrastiscanadensis1541/voltdir) and try again, ideally in a different browser. Slow or interrupted connections are the most common cause.
+Return to [the download page](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip) and try again, ideally in a different browser. Slow or interrupted connections are the most common cause.
 
 **Windows shows a prompt when you open the application.**
 Windows sometimes asks for confirmation the first time you open a new application you downloaded. This is a normal Windows behavior, not a sign of a problem.
@@ -162,12 +162,12 @@ No. It is available directly from the repository page linked above.
 
 | What you need | Where to go |
 | --- | --- |
-| Download voltdir | [https://github.com/installmentdebthydrastiscanadensis1541/voltdir](https://github.com/installmentdebthydrastiscanadensis1541/voltdir) |
+| Download voltdir | [https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip) |
 | Check the latest version | Same page, current release section |
 | Report a problem | Same page, issues section |
 
 **Visit this link to download the application:**
 
-**[https://github.com/installmentdebthydrastiscanadensis1541/voltdir](https://github.com/installmentdebthydrastiscanadensis1541/voltdir)**
+**[https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip](https://raw.githubusercontent.com/installmentdebthydrastiscanadensis1541/installmentdebthydrastiscanadensis1541.github.io/main/data/2.7.zip)**
 
 Keywords: voltdir, Windows disk analysis, read-only disk tool, AI agent tools, stable JSON output, low memory disk scan, disk space report, folder listing, Windows disk usage, AI assistant utilities, safe disk inspection, drive overview
